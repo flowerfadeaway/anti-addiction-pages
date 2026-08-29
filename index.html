@@ -3,35 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>隐私政策 — 我们不收集你的使用数据</title>
+<title>隐私政策 Privacy Policy — 屏幕时间数据永不离开你的设备</title>
 <style>
   body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.8}
-  h1{font-size:1.5em} .updated{color:#888;font-size:.9em}
+  h1{font-size:1.5em} h2{font-size:1.15em;margin-top:1.8em} .updated{color:#888;font-size:.9em}
   .card{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;padding:16px 20px;margin:20px 0}
+  .en{color:#666;font-size:.85em;font-weight:normal;margin-left:6px}
   code{background:#f5f5f5;padding:2px 6px;border-radius:4px;font-size:.9em}
+  table{border-collapse:collapse;width:100%;font-size:.92em}
+  td,th{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#fafafa}
 </style>
 </head>
 <body>
 
-<h1>隐私政策(占位版)</h1>
-<p class="updated">最后更新:2026-08-27 · 正式版将于 App 上架前发布,届时本页会更新为完整版</p>
+<h1>隐私政策 <span class="en">Privacy Policy</span></h1>
+<p class="updated">最后更新:2026-08-29</p>
 
 <div class="card">
-<strong>一句话版本:</strong>你的屏幕时间数据永不离开你的设备;我们服务器只中转「解锁请求/批准」的事件本身,看不到你屏蔽了哪些 App。
+<strong>一句话版本:</strong>你的屏幕时间数据永不离开你的设备;我们的服务器只中转「解锁申请/批准」的事件本身,看不到你屏蔽了哪些 App,也不收集你的浏览记录或应用使用明细。
 </div>
 
-<h2>我们如何处理你的数据</h2>
+<h2>一、我们收集什么,不收集什么 <span class="en">What We Collect / Don't Collect</span></h2>
+<table>
+<tr><th>类别</th><th>处理方式</th></tr>
+<tr><td>你在应用选择器中勾选的 App 列表</td><td><strong>不收集。</strong>由 iOS 系统进行令牌化(token)处理,仅保存在你的设备上,我们与你的伙伴都看不到具体应用名称</td></tr>
+<tr><td>浏览记录、应用使用明细</td><td><strong>不收集。</strong>无任何形式的网页/内容浏览数据采集</td></tr>
+<tr><td>屏幕时间数据</td><td><strong>不离开设备。</strong>今日统计(拦截次数/专注时段)完全在本机计算与存储</td></tr>
+<tr><td>通讯录、位置、照片、剪贴板</td><td><strong>不收集、不申请。</strong></td></tr>
+<tr><td>匿名设备标识(可重置)</td><td>收集。用于标识配对关系,可在系统设置中重置,与你的真实身份无关联</td></tr>
+<tr><td>推送通知令牌(APNs Token)</td><td>收集。仅用于向你的设备投送「伙伴的解锁申请/批准结果」通知</td></tr>
+</table>
+
+<h2>二、伙伴绑定数据 <span class="en">Partner Pairing Data</span></h2>
 <ul>
-<li><strong>应用选择留在设备上</strong>:你在应用选择器中勾选的 App 列表由系统进行令牌化(token)处理,仅保存在你的设备上,我们与你的伙伴都看不到具体应用名称。</li>
-<li><strong>屏蔽在设备上执行</strong>:所有屏蔽的施加与解除均在本机完成。</li>
-<li><strong>服务器只做信使</strong>:「伙伴解锁」功能中,服务器仅中转解锁请求与批准的事件,不包含任何应用明细。</li>
-<li><strong>我们不收集</strong>浏览记录、应用使用明细、通讯录或位置信息。</li>
+<li>「他人持锁」功能中,服务器存储:<strong>配对码、双方各自设置的昵称、解锁申请与批准的事件记录(申请时间/处理结果/解锁时长)、伙伴在线心跳时间戳</strong>;</li>
+<li>这些数据<strong>仅用于提供配对与解锁服务</strong>,不用于用户画像、广告、或任何第三方共享——我们没有广告,也没有第三方;</li>
+<li>本 App <strong>无账号体系</strong>:配对码即身份,我们不要求手机号、邮箱或任何实名信息。</li>
 </ul>
 
-<h2>联系我们</h2>
-<p>对本政策有疑问,请联系:<code>privacy@[上线前替换为正式邮箱]</code></p>
+<h2>三、系统权限说明 <span class="en">Permission Usage</span></h2>
+<ul>
+<li><strong>FamilyControls(家庭控制)</strong>:用于在本机生效与解除你对所选 App 的屏蔽——所有屏蔽逻辑<strong>100% 在设备本地执行</strong>,服务器不参与施加或解除屏蔽;</li>
+<li><strong>通知权限</strong>:仅用于伙伴批准/拒绝的提醒,关闭不影响屏蔽功能;</li>
+<li>本 App 不申请:位置、麦克风、相机、通讯录、健康、照片图库权限。</li>
+</ul>
 
-<p class="updated">— 本页为开发期占位页,部署于 GitHub Pages;正式隐私政策将在 App Store 提审前定稿 —</p>
+<h2>四、数据存储与删除 <span class="en">Storage & Deletion</span></h2>
+<ul>
+<li><strong>本地数据</strong>(屏蔽规则、统计):卸载 App 即全部删除;</li>
+<li><strong>云端数据</strong>(配对关系、事件记录):在 App 内发起解绑,双方确认后即从服务器删除;解锁申请记录自动过期清理;</li>
+<li>数据存储于中国境内云服务商(腾讯云),传输全程加密(HTTPS)。</li>
+</ul>
+
+<h2>五、儿童隐私 <span class="en">Children</span></h2>
+<ul>
+<li>本 App 面向 12 岁以上用户,不主动收集任何年龄信息;若监护人认为 12 岁以下儿童提供了数据,可联系我们删除。</li>
+</ul>
+
+<h2>六、联系我们 <span class="en">Contact</span></h2>
+<p>对本政策有疑问,或需行使数据删除权利:<code>privacy@[上线前替换为正式邮箱]</code></p>
+
+<p class="updated">— 本政策随 App 开发进度更新,重大变更会在此页公示;App 上架名称确定后本页将同步署名 —</p>
 
 </body>
 </html>
